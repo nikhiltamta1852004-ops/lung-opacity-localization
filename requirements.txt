@@ -1,0 +1,16 @@
+# Kaggle GPU notebook dependencies. Use the runtime's CUDA-enabled torch build.
+torch
+ultralytics
+albumentations==2.0.8
+pydicom
+opencv-python-headless
+pycocotools
+numpy
+pandas
+scikit-learn
+matplotlib
+PyYAML
+tqdm
+ipython
+kagglehub
+nbformat

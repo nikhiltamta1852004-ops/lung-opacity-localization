@@ -1,11 +1,29 @@
+# Local environments
 .venv/
 __pycache__/
-*.pyc
+.ipynb_checkpoints/
 .env*
+# Private data, checkpoints and generated artifacts
 *.zip
 *.dcm
+*.dicom
+*.pt
+*.pth
+*.onnx
+*.jpg
+*.jpeg
+*.png
+!assets/validation.png
 *.csv
 !metrics.csv
-!results.csv
-*.h5
-*.pt
+!results/*_epochs.csv
+!results/lesion_size_comparison.csv
+!results/robustness_comparison.csv
+!results/validation_error_analysis.csv
+data/
+CV_RSNA_Project/
+runs/
+metrics/
+yolo_640/
+configs/
+figures/
